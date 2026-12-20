@@ -1,4 +1,3 @@
-/* ---------- página ---------- */
 body {
   margin: 0;
   background: #f6f3ee;
@@ -29,7 +28,6 @@ main {
   padding: 24px 16px 48px;
 }
 
-/* cada seção vira um "painel" branco */
 .painel {
   background: #ffffff;
   border-radius: 12px;
@@ -47,7 +45,6 @@ main {
   font-size: 18px;
 }
 
-/* ---------- seletor de mês ---------- */
 .seletorMes {
   display: flex;
   align-items: center;
@@ -79,7 +76,6 @@ main {
   cursor: default;
 }
 
-/* ---------- formulários ---------- */
 .formulario {
   display: flex;
   flex-wrap: wrap;
@@ -111,7 +107,6 @@ main {
   background: #c95a3f;
 }
 
-/* ---------- tabelas ---------- */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -145,7 +140,6 @@ tr:hover td {
   color: #c2412d;
 }
 
-/* ---------- despesas em cartões ---------- */
 .dia {
   margin: 18px 0 8px;
   font-size: 14px;
@@ -186,7 +180,6 @@ tr:hover td {
   grid-column: 3;
 }
 
-/* ---------- cartões do resumo ---------- */
 .cartoes {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -237,7 +230,6 @@ tr:hover td {
   background: #2a9d8f;
 }
 
-/* cores conforme a situação do limite */
 .cartao.atencao { border-top-color: #e9a23b; }
 .cartao.atencao .preenchido { background: #e9a23b; }
 .cartao.atencao .etiqueta { background: #fff1d6; color: #8a5a07; }
@@ -249,7 +241,6 @@ tr:hover td {
 .cartao.sem-limite { border-top-color: #8d99ae; }
 .cartao.sem-limite .etiqueta { background: #edf0f4; color: #5f6f6c; }
 
-/* ---------- celular ---------- */
 @media (max-width: 600px) {
   .topo h1 { font-size: 28px; }
   .seletorMes h2 { font-size: 18px; }
