@@ -23,6 +23,6 @@ A página tem três partes:
 1. Deixe a API rodando em `http://127.0.0.1:5000` (veja o README do `api-controle-gastos`).
 2. Clone este repositório:
    ```
-   git clone https://github.com/SEU-USUARIO/front-controle-gastos.git
+   git clone https://github.com/Felipinhooo/front-controle-gastos.git
    ```
 3. Abra o arquivo **`index.html`** no navegador (duplo clique). Não é preciso instalar nada.
