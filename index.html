@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bolso em Dia</title>
+  <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<body>
+  <header class="topo">
+    <h1>Bolso em Dia</h1>
+    <p>Controle seus gastos por categoria e veja quando um limite está perto de estourar.</p>
+  </header>
+
+  <main>
+    <!-- Resumo do mês: preenchido pela função getResumo() -->
+    <section class="painel">
+      <!-- Seletor de mês: as setas chamam mudaMes(-1) e mudaMes(1) -->
+      <div class="seletorMes">
+        <button onclick="mudaMes(-1)" class="botaoMes" title="Mês anterior">&lsaquo;</button>
+        <h2>Resumo de <span id="mesResumo"></span></h2>
+        <button onclick="mudaMes(1)" class="botaoMes" id="botaoProximo" title="Próximo mês">&rsaquo;</button>
+      </div>
+      <p class="total">Total gasto no mês: <strong id="totalMes">R$ 0,00</strong></p>
+      <div id="cartoesResumo" class="cartoes"></div>
+    </section>
+
+    <!-- Categorias: formulário + tabela preenchida pela função getCategorias() -->
+    <section class="painel">
+      <h2>Categorias</h2>
+      <div class="formulario">
+        <input type="text" id="nomeCategoria" placeholder="Nome (ex.: Mercado)">
+        <input type="number" id="limiteCategoria" placeholder="Limite mensal (opcional)" min="0" step="0.01">
+        <button onclick="novaCategoria()" class="botaoAdicionar">Adicionar</button>
+      </div>
+      <table id="tabelaCategorias">
+        <tr>
+          <th>Nome</th>
+          <th>Limite mensal</th>
+          <th>Despesas (total)</th>
+          <th></th>
+        </tr>
+      </table>
+    </section>
+
+    <!-- Despesas: formulário + tabela preenchida pela função getDespesas() -->
+    <section class="painel">
+      <h2>Despesas de <span id="mesDespesas"></span></h2>
+      <div class="formulario">
+        <input type="text" id="descricaoDespesa" placeholder="Descrição (ex.: Feira)">
+        <input type="number" id="valorDespesa" placeholder="Valor (R$)" min="0" step="0.01">
+        <input type="date" id="dataDespesa">
+        <select id="categoriaDespesa"></select>
+        <button onclick="novaDespesa()" class="botaoAdicionar">Adicionar</button>
+      </div>
+      <div id="listaDespesas"></div>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+
+</html>
